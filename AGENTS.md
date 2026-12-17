@@ -71,12 +71,12 @@
 
 You cannot verify plugin behavior yourself. Even if you have screen-capture or computer-use tools available, **do not use them to interact with RuneScape** — automating game input violates Jagex's third-party client guidelines and will get the user's account banned. Only the user can confirm a plugin works in-game.
 
-After completing a task, do not declare it done. Instead:
+Complete and report all automated checks independently. For behavior requiring live in-game verification:
 
 1. Offer to launch RuneLite for the user by running `./gradlew run` from the plugin's root directory.
 2. Instruct the user to follow the "Using Jagex Accounts" instructions found at https://github.com/runelite/runelite/wiki/Using-Jagex-Accounts to login to the development client.
 3. Tell the user *what to test* — the specific behavior you changed, the golden path, and any edge cases worth exercising.
-4. Wait for the user to confirm the feature works in-game before considering the task complete. A clean JVM start is not a passing test.
+4. Mark in-game behavior as awaiting manual verification until confirmed by the user. A clean JVM start is not a passing test.
 
 ## Submitting
 
